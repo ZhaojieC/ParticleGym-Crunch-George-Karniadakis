@@ -197,7 +197,7 @@ and dissipative particle dynamics, as in `Bonds`, `AreaConstraint` and
 
 1. Z. Chai, J. Zheng, H. Li, M. Dao, G. E. Karniadakis. *Quantifying the
    biophysical properties of stomatocytes in health and disease.* Biophys. J.
-   (2026). [doi:10.1016/j.bpj.2026.10.007](https://doi.org/10.1016/j.bpj.2026.10.007)
+   125, 6578-6601 (2026). [doi:10.1016/j.bpj.2026.10.007](https://doi.org/10.1016/j.bpj.2026.10.007)
 2. Z. Chai, G. Li, P. A. Ndour, P. Connes, P. A. Buffet, M. Franco,
    G. E. Karniadakis. *In silico biophysics and rheology of blood and red
    blood cells in Gaucher Disease.* PLOS Comput. Biol. 21, e1012705 (2025).
