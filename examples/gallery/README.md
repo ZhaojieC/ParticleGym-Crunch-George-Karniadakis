@@ -16,7 +16,7 @@ fixed random seed.
 | `cell_migration.gif` | `cell_migration.py` | Pillow |
 | `dpd_demixing.gif` | `dpd_demixing.py` | Pillow |
 | `evacuation_chamber_3d.gif` | the four steps below | Pillow, OVITO |
-| `encircle_3d.gif` | the [drone-encircle](https://github.com/ZhaojieC/drone-encircle) repository | |
+| `encircle_3d.gif` | the [drone-encircle](https://github.com/ZhaojieC/Drone-Encircle-Crunch-George-Karniadakis) repository | |
 
 ```bash
 pip install -e ".[viz]"

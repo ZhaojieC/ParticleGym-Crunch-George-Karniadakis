@@ -7,9 +7,9 @@ measurements or reproduces a published result in numbers. Where a model is
 taken from a paper, this page states what was taken and what differs.
 
 The numbers on this page are printed by the scripts in
-[`examples/gallery`](https://github.com/ZhaojieC/particlegym/tree/main/examples/gallery)
+[`examples/gallery`](https://github.com/ZhaojieC/ParticleGym-Crunch-George-Karniadakis/tree/main/examples/gallery)
 and by
-[`benchmarks/baselines.py`](https://github.com/ZhaojieC/particlegym/blob/main/benchmarks/baselines.py)
+[`benchmarks/baselines.py`](https://github.com/ZhaojieC/ParticleGym-Crunch-George-Karniadakis/blob/main/benchmarks/baselines.py)
 (reference output: `benchmarks/baselines.txt`), with fixed random seeds. The
 policies are scripted; no learning is involved yet.
 

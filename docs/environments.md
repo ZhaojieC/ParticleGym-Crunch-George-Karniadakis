@@ -17,7 +17,7 @@
 "Experimental" means: the mechanics are tested, but the environment has not
 been compared with measurements and reproduces no published result in
 numbers. The drone-encirclement environment of the gallery lives in its own
-repository, [drone-encircle](https://github.com/ZhaojieC/drone-encircle).
+repository, [drone-encircle](https://github.com/ZhaojieC/Drone-Encircle-Crunch-George-Karniadakis).
 
 ## Interface
 

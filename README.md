@@ -2,7 +2,9 @@
 
 **Physics-based particle simulations as fast reinforcement-learning environments, in 2D and 3D.**
 
-[![CI](https://github.com/ZhaojieC/particlegym/actions/workflows/ci.yml/badge.svg)](https://github.com/ZhaojieC/particlegym/actions/workflows/ci.yml)
+*[CRUNCH Group](https://www.brown.edu/research/projects/crunch/) of Prof. [George Em Karniadakis](https://www.brown.edu/research/projects/crunch/george-karniadakis), Brown University. Until December 2026 this repository was called `particlegym`; links to the old name lead here.*
+
+[![CI](https://github.com/ZhaojieC/ParticleGym-Crunch-George-Karniadakis/actions/workflows/ci.yml/badge.svg)](https://github.com/ZhaojieC/ParticleGym-Crunch-George-Karniadakis/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 <table>
@@ -43,7 +45,7 @@
   </tr>
   <tr>
     <td align="center">60 agents leave a 3D chamber through a door and a ceiling hatch</td>
-    <td align="center">8 drones encircle a moving target (<a href="https://github.com/ZhaojieC/drone-encircle">drone-encircle</a>, built on ParticleGym)</td>
+    <td align="center">8 drones encircle a moving target (<a href="https://github.com/ZhaojieC/Drone-Encircle-Crunch-George-Karniadakis">drone-encircle</a>, built on ParticleGym)</td>
     <td align="center"></td>
   </tr>
   <tr>
@@ -94,7 +96,7 @@ some of them. It is built around three goals:
 ## Quick start
 
 ```bash
-git clone https://github.com/ZhaojieC/particlegym
+git clone https://github.com/ZhaojieC/ParticleGym-Crunch-George-Karniadakis particlegym
 cd particlegym
 pip install -e ".[viz]"
 ```
