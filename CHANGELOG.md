@@ -19,7 +19,7 @@ The first release. It contains what the roadmap planned for the versions
   desired directions; several physics substeps per control step; exits
   through real doors with the alive mask and recorded exit times; crowd
   policies for pedestrians that are not agents
-  ([#3](https://github.com/ZhaojieC/particlegym/issues/3)).
+  ([#3](https://github.com/ZhaojieC/ParticleGym-Crunch-George-Karniadakis/issues/3)).
 - Example: room evacuation with agents that walk to the nearest door.
 - Three-dimensional rooms in `Evacuation`: a `room` with three edge lengths
   gives a 3D chamber in which pedestrians move freely in all directions
@@ -72,7 +72,7 @@ The first release. It contains what the roadmap planned for the versions
   `Herding-v0` and `Microswimmer-v0`, and `PettingZooEnv` for the parallel
   multi-agent interface. Optional dependencies: `pip install
   "particlegym[gymnasium,pettingzoo]"`
-  ([#5](https://github.com/ZhaojieC/particlegym/issues/5)).
+  ([#5](https://github.com/ZhaojieC/ParticleGym-Crunch-George-Karniadakis/issues/5)).
 - Baselines `particlegym.baselines`: PPO with a policy shared by all agents
   (`ppo`) and tabular Q-learning (`q_learning`), in pure JAX; several seeds
   train in one compiled program.

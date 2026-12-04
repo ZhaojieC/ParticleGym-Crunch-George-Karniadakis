@@ -1,5 +1,7 @@
 # ParticleGym
 
+*[CRUNCH Group](https://www.brown.edu/research/projects/crunch/) of Prof. [George Em Karniadakis](https://www.brown.edu/research/projects/crunch/george-karniadakis), Brown University.*
+
 **Fast, physically validated 2D/3D particle-dynamics environments for
 reinforcement learning.**
 
@@ -29,7 +31,7 @@ More animations are in the [gallery](gallery.md).
 ## Installation
 
 ```bash
-git clone https://github.com/ZhaojieC/particlegym
+git clone https://github.com/ZhaojieC/ParticleGym-Crunch-George-Karniadakis particlegym
 cd particlegym
 pip install -e ".[viz]"
 ```
@@ -62,7 +64,7 @@ print(temperature[-500:].mean())  # close to 1.0
 
 The quick start in the project README shows pedestrians leaving a room through
 a door. The notebook
-[`examples/quickstart.ipynb`](https://github.com/ZhaojieC/particlegym/blob/main/examples/quickstart.ipynb)
+[`examples/quickstart.ipynb`](https://github.com/ZhaojieC/ParticleGym-Crunch-George-Karniadakis/blob/main/examples/quickstart.ipynb)
 goes from a room evacuation to a game and a trained policy in four steps, and
 the `examples/` directory contains complete scripts.
 

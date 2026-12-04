@@ -6,7 +6,7 @@ physics models, documentation and benchmark results are all welcome.
 ## Development setup
 
 ```bash
-git clone <repository-url>
+git clone <repository-url> particlegym
 cd particlegym
 python -m venv .venv && source .venv/bin/activate
 pip install -e ".[dev]"

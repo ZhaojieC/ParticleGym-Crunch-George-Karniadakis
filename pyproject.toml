@@ -62,7 +62,7 @@ replacement = 'src="https://raw.githubusercontent.com/ZhaojieC/particlegym/main/
 
 [[tool.hatch.metadata.hooks.fancy-pypi-readme.substitutions]]
 pattern = '\]\(((?:docs|examples)(?:/[^)]*)?|[A-Z_]+(?:\.md)?)\)'
-replacement = '](https://github.com/ZhaojieC/particlegym/blob/main/\1)'
+replacement = '](https://github.com/ZhaojieC/ParticleGym-Crunch-George-Karniadakis/blob/main/\1)'
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

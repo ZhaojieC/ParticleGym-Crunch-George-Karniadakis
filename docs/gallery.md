@@ -1,7 +1,7 @@
 # Gallery
 
 Every animation is a simulation with ParticleGym, made by a script in
-[`examples/gallery`](https://github.com/ZhaojieC/particlegym/tree/main/examples/gallery)
+[`examples/gallery`](https://github.com/ZhaojieC/ParticleGym-Crunch-George-Karniadakis/tree/main/examples/gallery)
 with a fixed random seed.
 
 ## Crowds
@@ -98,5 +98,5 @@ there is no gravity. Rendered with OVITO.
 
 Eight drones climb to an orbit above a moving target and spread evenly around
 it. This environment lives in a separate repository,
-[drone-encircle](https://github.com/ZhaojieC/drone-encircle), and is built on
+[drone-encircle](https://github.com/ZhaojieC/Drone-Encircle-Crunch-George-Karniadakis), and is built on
 the physics core of ParticleGym.
